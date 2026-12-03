@@ -2,8 +2,14 @@
 
 /******************************** COLOR SCHEME ********************************/
 :root {
-    --color-primary: #173B63;
-    --color-secondary: #B8323C;
+    --color-primary: #4B2E22;
+    /* Espresso Brown - main brand color */
+    --color-secondary: #7E9B7A;
+    /* Sage Green - accent color */
+    --color-tertiary: #D6A06B;
+    /* Caramel */
+    --color-quaternary: #C96B5A;
+    /* Terracotta */
 
     /*Series of Grey Scale Colors*/
     --color-mygrey-05: lab(98% 0 0);
@@ -36,7 +42,7 @@
 body {
     font-family: "DM Sans", sans-serif;
     /* Uses the chosen font on the whole page */
-    background-color: var(--color-mygrey-05);
+    background-color: #F8EFE3;
     /* Changes the color of the website background */
 }
 
@@ -53,14 +59,14 @@ header {
     /* Lines the items up along the bottom */
     column-gap: 8px;
     /* Adds space between the items */
-    border-bottom: solid 1px var(--color-mygrey-20);
-    /* Adds space between the items */
+    border-bottom: solid 1px var(--color-tertiary)
+        /* Changes border color and adds space between the items */
 }
 
 header img {
     display: block;
     /* Makes the logo behave like its own block */
-    width: 147px;
+    width: 145px;
     /* Makes the logo fill the width of its grid space */
     height: auto;
     /* Keeps the logo from looking stretched */
@@ -73,7 +79,7 @@ header img {
 /******************************** NAVIGATION ********************************/
 /* Controls how the navigation menu looks */
 nav {
-    background-color: var(--color-mygrey-20);
+    background-color: var(--color-primary);
     /* Sets the background color of the navigation menu */
     display: none;
     /* Hides the menu on small screens until the hamburger is clicked */
@@ -96,7 +102,8 @@ nav a {
     /* Sets the size of the navigation link text */
     font-weight: 400;
     /* Sets the navigation text to normal thickness */
-    color: var(--color-mygrey-90);
+    color: #F8EFE3;
+    /* Changes the color of the text on the nav bar */
     text-decoration: none;
     padding: .85rem 10px;
 }
@@ -105,16 +112,17 @@ nav a {
 nav a:hover {
     background-color: var(--color-secondary);
     /*Sets the background color of the hover over on navigation menu*/
-    color: var(--color-mygrey-10);
+    color: var(--color-primary);
     /* Changes the text color when hovering over a link */
     /*Sets the font color of the hover over on navigation menu*/
 }
 
 /* Shows which navigation link is the current page */
 nav li.active a {
-    background-color: var(--color-primary);
+    background-color: var(--color-tertiary);
     /* Changes the background color of the active page link */
-    color: var(--color-mygrey-10);
+    color: var(--color-primary);
+    /* Changes the text color of the selected tab */
 }
 
 /* Shows the navigation menu after the hamburger button is clicked */
@@ -123,36 +131,7 @@ nav.show {
     /* Makes the hidden navigation menu appear */
 }
 
-/******************************** SUB NAVIGATION ********************************/
-/* Controls the buttons used to filter presidents by political party */
-.subnav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 1rem 10px;
-}
 
-/* Controls how each filter button looks */
-.subnav button {
-    border: none;
-    background-color: var(--color-mygrey-20);
-    color: var(--color-mygrey-90);
-    padding: .6rem 1rem;
-    border-radius: 4px;
-    cursor: pointer;
-}
-
-/* Changes the button when the mouse is over it */
-.subnav button:hover {
-    background-color: var(--color-secondary);
-    color: var(--color-mygrey-10);
-}
-
-/* Shows which filter button is currently selected */
-.subnav button.current {
-    background-color: var(--color-primary);
-    color: var(--color-mygrey-10);
-}
 
 /******************************** HAMBURGER ********************************/
 /* Controls how the hamburger menu button looks */
@@ -185,7 +164,7 @@ nav.show {
 
 /******************************** MAIN STUFF ********************************/
 h1 {
-    font-size: 1.5rem;
+    font-size: 2 rem;
     /* Sets the heading text size */
     color: var(--color-primary);
     /* Sets the heading text color */
@@ -196,76 +175,57 @@ h1 {
 }
 
 
-/******************************** PRESIDENT CARDS ********************************/
-/* Creates a responsive grid for all of the president cards */
-.allpresidents {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, 300px);
-    gap: 10px;
+
+/******************************** RECIPE DISPLAY ********************************/
+
+/* Controls the area where the selected recipe appears */
+.recipes {
     margin: 10px;
 }
 
-/* Styles each president card */
-.allpresidents section {
-    border: solid 1px var(--color-mygrey-20);
+/* Styles the selected recipe details */
+.recipe-details {
+    border: solid 1px var(--color-tertiary);
     border-radius: 6px;
+    background-color: #FFFDF9;
     overflow: hidden;
+    padding: 10px;
+    margin-top: 20px; 
+    margin-bottom: 20px; 
 }
 
-/* Styles the president name at the top of each card */
-.allpresidents h2 {
+/* Styles the selected recipe title */
+.recipes h2 {
     margin: 0;
+    margin-bottom: 10px;
     padding: .6rem 10px;
     text-align: center;
-    font-size: 1.2rem;
+    font-size: 1.5rem;
     font-weight: 600;
-    color: white;
+    color: var(--color-primary);
 }
 
-/* Color used for presidents with no political party */
-.none h2 {
-    background-color: var(--color-mygrey-70);
-}
-
-/* Color used for Federalist presidents */
-.federalist h2 {
-    background-color: var(--color-primary);
-}
-
-/* Color used for Republican presidents */
-.republican h2 {
-    background-color: #9E2A2B;
-}
-
-/* Color used for Democratic presidents */
-.democratic h2 {
-    background-color: #2E5EAA;
-}
-
-/* Color used for Democratic-Republican presidents */
-.democratic-republican h2 {
-    background-color: #a33b0e;
-}
-
-/* Color used for Whig presidents */
-.whig h2 {
-    background-color: #8A6D3B;
-}
-
-/* Makes each president image fit inside the card */
-.allpresidents img {
+/* Makes the selected recipe image fit on the screen */
+.recipes img {
     display: block;
     width: 100%;
-    height: 400px;
+    height: auto;
     object-fit: cover;
 }
 
-/* Styles the information below each president image */
-.allpresidents p {
-    margin: .5rem 10px;
-    color: var(--color-mygrey-70);
-    font-weight: 300;
+/* Styles the ingredients and directions headings */
+.recipe-details h3 {
+    color: var(--color-primary);
+    font-size: 1.2rem;
+    font-weight: 600;
 }
+
+/* Adds space between the ingredients and directions */
+.recipe-details li {
+    margin-bottom: 10px;
+    color: var(--color-primary);
+}
+
 
 
 /******************************** SOCIAL STUFF ********************************/
@@ -305,22 +265,24 @@ h1 {
     /* Centers the icon from left to right */
     align-items: center;
     /* Centers the icon from top to bottom */
-    background-color: var(--color-mygrey-05);
+    background-color: #FFFDF9;
     /* Gives the icon box a light transparent background */
 }
 
 /* Changes the social icon box when the mouse is over it */
-.social a:hover {
-    background-color: var(--color-mygrey-10);
-    /* Makes the background lighter when hovering over the icon */
+    .social a:hover {
+    background-color: var(--color-tertiary);
+    /* Uses Caramel when hovering over the social icons */
 }
 
 
 /******************************** FOOTER STUFF ********************************/
 /* Controls how the footer at the bottom of the page looks */
 footer {
-    background-color: var(--color-mygrey-20);
+    background-color: var(--color-primary);
     /* Sets the footer background color */
+    color: #F8EFE3;
+    /* Sets the footer text color */
     padding: 1rem 0;
     /* Adds space above and below the footer content */
     text-align: center;

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "iced-vanilla-latte",
+    "title": "Iced Vanilla Latte",
+    "image": "images/iced-vanilla-latte.webp",
+    "ingredients": [
+      "2 shots espresso",
+      "1 cup milk",
+      "2 tablespoons vanilla syrup",
+      "1 cup ice"
+    ],
+    "directions": [
+      "Brew two shots of espresso and let them cool slightly.",
+      "Fill a tall glass with ice.",
+      "Add the vanilla syrup to the glass.",
+      "Pour the milk over the ice.",
+      "Add the espresso, stir, and serve."
+    ]
+  },
+  {
+    "id": "brown-sugar-espresso",
+    "title": "Brown Sugar Shaken Espresso",
+    "image": "images/brown-sugar-espresso.webp",
+    "ingredients": [
+      "2 shots espresso",
+      "2 teaspoons brown sugar",
+      "1/4 teaspoon ground cinnamon",
+      "1/2 cup oat milk",
+      "1 cup ice"
+    ],
+    "directions": [
+      "Brew two shots of espresso.",
+      "Stir the brown sugar and cinnamon into the hot espresso.",
+      "Add the espresso mixture and ice to a cocktail shaker.",
+      "Shake for about 15 seconds until chilled and foamy.",
+      "Pour into a glass and top with oat milk."
+    ]
+  },
+  {
+    "id": "strawberry-matcha",
+    "title": "Strawberry Matcha Latte",
+    "image": "images/strawberry-matcha.webp",
+    "ingredients": [
+      "1 teaspoon matcha powder",
+      "2 tablespoons warm water",
+      "1/2 cup chopped strawberries",
+      "1 tablespoon sugar",
+      "3/4 cup milk",
+      "1 cup ice"
+    ],
+    "directions": [
+      "Mash the strawberries and sugar together until they form a chunky puree.",
+      "Whisk the matcha powder with warm water until smooth.",
+      "Add the strawberry puree to the bottom of a glass.",
+      "Fill the glass with ice and pour in the milk.",
+      "Slowly pour the matcha over the milk and serve."
+    ]
+  },
+  {
+    "id": "iced-chai",
+    "title": "Iced Chai Latte",
+    "image": "images/iced-chai.webp",
+    "ingredients": [
+      "1/2 cup chai tea concentrate",
+      "3/4 cup milk",
+      "1 tablespoon vanilla syrup",
+      "1 cup ice",
+      "Ground cinnamon for topping"
+    ],
+    "directions": [
+      "Fill a tall glass with ice.",
+      "Pour the chai tea concentrate over the ice.",
+      "Add the vanilla syrup.",
+      "Pour in the milk and stir until combined.",
+      "Sprinkle with cinnamon and serve."
+    ]
+  },
+  {
+    "id": "caramel-cold-brew",
+    "title": "Salted Caramel Cold Brew",
+    "image": "images/caramel-cold-brew.webp",
+    "ingredients": [
+      "1 cup cold brew coffee",
+      "2 tablespoons caramel sauce",
+      "1/4 cup heavy whipping cream",
+      "2 tablespoons milk",
+      "A pinch of sea salt",
+      "1 cup ice"
+    ],
+    "directions": [
+      "Stir one tablespoon of caramel sauce into the cold brew.",
+      "Fill a glass with ice and pour in the cold brew.",
+      "Combine the heavy cream, milk, remaining caramel sauce, and sea salt.",
+      "Whisk or froth the cream mixture until thick and foamy.",
+      "Pour the salted caramel foam over the cold brew and serve."
+    ]
+  },
+  {
+    "id": "frozen-hot-chocolate",
+    "title": "Frozen Hot Chocolate",
+    "image": "images/frozen-hot-chocolate.webp",
+    "ingredients": [
+      "1 cup milk",
+      "2 tablespoons hot chocolate mix",
+      "1 tablespoon chocolate syrup",
+      "2 cups ice",
+      "Whipped cream for topping",
+      "Chocolate shavings for topping"
+    ],
+    "directions": [
+      "Add the milk, hot chocolate mix, and chocolate syrup to a blender.",
+      "Blend briefly until the chocolate mixture is combined.",
+      "Add the ice and blend until smooth and slushy.",
+      "Pour into a tall glass.",
+      "Top with whipped cream and chocolate shavings."
+    ]
+  },
+  {
+    "id": "peach-iced-tea",
+    "title": "Peach Iced Tea",
+    "image": "images/peach-iced-tea.webp",
+    "ingredients": [
+      "2 black tea bags",
+      "1 cup hot water",
+      "1/2 cup peach nectar",
+      "1 tablespoon honey",
+      "1 cup ice",
+      "Fresh peach slices for garnish"
+    ],
+    "directions": [
+      "Steep the black tea bags in hot water for 4 minutes.",
+      "Remove the tea bags and stir in the honey.",
+      "Let the tea cool completely.",
+      "Add the peach nectar and stir until combined.",
+      "Pour over ice and garnish with fresh peach slices."
+    ]
+  },
+  {
+    "id": "strawberry-lemonade",
+    "title": "Strawberry Lemonade",
+    "image": "images/strawberry-lemonade.webp",
+    "ingredients": [
+      "1 cup fresh strawberries",
+      "1/4 cup freshly squeezed lemon juice",
+      "2 tablespoons sugar",
+      "1 cup cold water",
+      "1 cup ice",
+      "Lemon slices for garnish"
+    ],
+    "directions": [
+      "Remove the strawberry stems and cut the strawberries in half.",
+      "Blend the strawberries, lemon juice, sugar, and water until smooth.",
+      "Taste and add more sugar if needed.",
+      "Fill a glass with ice and pour in the strawberry lemonade.",
+      "Garnish with lemon slices and serve."
+    ]
+  }
+]
