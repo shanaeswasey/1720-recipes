@@ -106,6 +106,7 @@ nav a {
     /* Changes the color of the text on the nav bar */
     text-decoration: none;
     padding: .85rem 10px;
+    min-height: 44px; /* Keeps recipe navigation links large enough to tap */
 }
 
 /* Changes how a navigation link looks when the mouse is over it */
