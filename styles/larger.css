@@ -23,9 +23,9 @@
     /* Places the navigation links in a row */
     nav ul {
         display: flex;
-        /* Places the links next to each other */
+        flex-wrap: wrap;
+        /* Moves extra links onto another row when needed */
         margin-left: 10px;
-        /* Adds a little space on the left side of the menu */
     }
 
     /* Controls the look of each navigation link */
@@ -33,7 +33,8 @@
         border-left: solid 1px var(--color-mygrey-30);
         /* Adds a line to the right side of the last link */
         padding: .4rem 20px;
-        min-height: 44px; /* Keeps desktop navigation links at least 44px tall */
+        min-height: 44px;
+        /* Keeps desktop navigation links at least 44px tall */
     }
 
     /* Adds a divider line to the last navigation link */
