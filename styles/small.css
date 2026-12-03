@@ -34,7 +34,7 @@
 /******************************** BODY TAGS ********************************/
 /* Controls the basic look of the whole page */
 body {
-    font-family: "Libre Franklin", sans-serif;
+    font-family: "DM Sans", sans-serif;
     /* Uses the chosen font on the whole page */
     background-color: var(--color-mygrey-05);
     /* Changes the color of the website background */
